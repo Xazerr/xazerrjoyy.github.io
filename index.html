@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Joy, My Forever — A Letter</title>
+<meta name="description" content="A little love letter for Joy Benedict." />
+
+<!-- Fonts: Caveat for handwriting moments, Quicksand for body, Playfair for formal headings -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Ambient floating hearts/petals layer, filled by JS -->
+<div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+
+<!-- ============ ENVELOPE INTRO ============ -->
+<div class="envelope-screen" id="envelopeScreen">
+  <div class="envelope-screen__inner">
+    <p class="envelope-screen__eyebrow">a letter for</p>
+    <h1 class="envelope-screen__name">Joy Benedict</h1>
+
+    <button class="envelope" id="envelopeButton" aria-label="Open the letter">
+      <span class="envelope__back"></span>
+      <span class="envelope__letter">
+        <span class="envelope__letter-line"></span>
+        <span class="envelope__letter-line"></span>
+        <span class="envelope__letter-line short"></span>
+      </span>
+      <span class="envelope__flap"></span>
+      <span class="envelope__seal">
+        <svg viewBox="0 0 64 64" class="seal-icon">
+          <circle cx="32" cy="32" r="31" class="seal-icon__bg"/>
+          <path class="seal-icon__cat" d="M19 30c0-7 5-12 13-12s13 5 13 12c0 8-6 15-13 15s-13-7-13-15z"/>
+          <path class="seal-icon__ear" d="M21 21l3 7-7-2z"/>
+          <path class="seal-icon__ear" d="M43 21l-3 7 7-2z"/>
+          <path class="seal-icon__heart" d="M32 34c-4-4-9-2-9 2 0 3 4 6 9 9 5-3 9-6 9-9 0-4-5-6-9-2z"/>
+        </svg>
+      </span>
+    </button>
+
+    <p class="envelope-screen__hint">tap the seal to open</p>
+  </div>
+</div>
+
+<!-- ============ STICKY NAV RIBBON ============ -->
+<nav class="ribbon-nav" id="ribbonNav" aria-label="Section navigation">
+  <a href="#story">our story</a>
+  <a href="#favorite">why you</a>
+  <a href="#future">our future</a>
+  <a href="#ask">a question</a>
+  <a href="#poem">the closing</a>
+</nav>
+
+<main id="siteMain" class="site-main">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="hero">
+    <p class="eyebrow">postmarked with love · two years and counting</p>
+    <h1 class="hero__title">
+      To my <span class="script">cutiepie</span>,<br>
+      my <span class="script">sugarplum</span>,<br>
+      my favorite <span class="script">person</span>.
+    </h1>
+    <p class="hero__sub">
+      Hi, Joy. Yes, you — Babyboo, Cupcake, Honeybun, Wifeypie (I'm practicing that last one early 🤭).
+      Before you scroll any further, just know this whole page exists because I genuinely
+      think you're the best thing that's ever happened to me. So I wrote it down. All of it.
+    </p>
+
+    <div class="forever-counter" id="foreverCounter" aria-live="polite">
+      <p class="forever-counter__label">we've officially been "us" for</p>
+      <div class="forever-counter__digits" id="counterDigits">
+        <span class="counter-block"><strong id="cYears">00</strong><small>years</small></span>
+        <span class="counter-block"><strong id="cMonths">00</strong><small>months</small></span>
+        <span class="counter-block"><strong id="cDays">00</strong><small>days</small></span>
+      </div>
+      <p class="forever-counter__note">(and I'm not planning on letting that number stop growing) 💗</p>
+    </div>
+
+    <a href="#story" class="scroll-cue" aria-label="Scroll to read our story">
+      <span></span> keep reading
+    </a>
+  </header>
+
+  <!-- ============ OUR STORY / TIMELINE ============ -->
+  <section class="section" id="story">
+    <p class="section__eyebrow">chapter one</p>
+    <h2 class="section__title">Our Story, So Far</h2>
+    <p class="section__intro">
+      Who knew a random Snapchat DM would turn into the realest, sweetest, most stubbornly
+      persistent love story of my life? Here's our route so far — postmarked along the way.
+    </p>
+
+    <ol class="mailroute" id="mailroute">
+      <li class="mailroute__stop">
+        <span class="postmark">stop 01</span>
+        <h3>The DM</h3>
+        <p>It started with a Snapchat message I almost didn't send. I'm so glad I did — because somehow that turned into <em>this</em>: us, two years deep, still texting like there's so much left to say. There always is.</p>
+      </li>
+      <li class="mailroute__stop">
+        <span class="postmark">stop 02</span>
+        <h3>Long Distance, Never Distant</h3>
+        <p>University put miles between us, but it never once made you feel far. You became my first "good morning" and my last "goodnight," the person I tell about my day before I've even fully processed it myself.</p>
+      </li>
+      <li class="mailroute__stop">
+        <span class="postmark">stop 03</span>
+        <h3>The Arguments That Taught Us</h3>
+        <p>We've fought. Real fights, the kind that scare you a little. But every single one taught us something about how to love each other better — how to listen harder, apologize fully, and choose each other on purpose, not just by default.</p>
+      </li>
+      <li class="mailroute__stop">
+        <span class="postmark">stop 04</span>
+        <h3>The Two Weeks We Spent Apart</h3>
+        <p>There was a time we actually called it off. Two weeks of silence that felt like two years. And somewhere in that silence, it became so clear: this wasn't something I was willing to lose. So we came back — not because it was easy, but because it was right.</p>
+      </li>
+      <li class="mailroute__stop">
+        <span class="postmark">stop 05</span>
+        <h3>Here. Now. Still Us.</h3>
+        <p>Two years later, still choosing you. Still laughing at the same dumb jokes. Still building something that I'd bet my whole future on. Especially because — I am.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ WHY YOU / FAVORITE PERSON ============ -->
+  <section class="section section--blush" id="favorite">
+    <p class="section__eyebrow">chapter two</p>
+    <h2 class="section__title">Why You're My Favorite Person</h2>
+    <p class="section__intro">
+      Not "a" favorite person. <em>The</em> favorite person. Here's a short, incomplete,
+      forever-growing list of reasons why.
+    </p>
+
+    <div class="reason-grid">
+      <article class="reason-card">
+        <span class="reason-card__icon">🌅</span>
+        <p>You're my first thought when I wake up, and somehow still the last one before I fall asleep.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">🫂</span>
+        <p>You understand me better than anyone else ever has — even the parts of me I haven't fully figured out yet.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">💬</span>
+        <p>I genuinely couldn't have imagined, back then, that a casual DM would turn into the easiest, realest relationship I've ever known.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">🛡️</span>
+        <p>You're my best friend before anything else. The person I want to tell good news to first, always.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">🎂</span>
+        <p>I want to celebrate every single one of my birthdays with you. Not most. All of them.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">🌱</span>
+        <p>You make resilience look easy. We've been through hard seasons and you still choose softness, still choose us.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">😂</span>
+        <p>You're the only person whose humor matches mine perfectly enough to make me laugh at 2am over nothing.</p>
+      </article>
+      <article class="reason-card">
+        <span class="reason-card__icon">🙏</span>
+        <p>You love God, and you let that shape how you love me — patiently, faithfully, on purpose.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ OUR FUTURE ============ -->
+  <section class="section" id="future">
+    <p class="section__eyebrow">chapter three</p>
+    <h2 class="section__title">Everywhere We're Still Going</h2>
+    <p class="section__intro">
+      This is the part I think about more than I probably should during lectures.
+      Here's the future I'm building toward, with you, on purpose.
+    </p>
+
+    <div class="future-grid">
+      <article class="future-card">
+        <span class="future-card__icon">✈️</span>
+        <h3>Twenties, Spent Traveling</h3>
+        <p>Before anything settles down, I want passports full of stamps with you. New cities, questionable hostel decisions, and you as my favorite travel companion.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">💼</span>
+        <h3>Financial Freedom, Built Together</h3>
+        <p>We work hard now so that later, we get to actually enjoy what we build — without money deciding our timeline for us.</p>
+      </article>
+      <article class="future-card future-card--gold">
+        <span class="future-card__icon">💍</span>
+        <h3>A Proposal (Coming Eventually)</h3>
+        <p>This isn't it — don't worry, I have better timing than a website launch. But it's coming. Consider this your very official, very unofficial notice.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">👰🤵</span>
+        <h3>The Wedding</h3>
+        <p>Loud, joyful, probably too many of your relatives crying before mine. Exactly the kind of day our story deserves.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">🙏</span>
+        <h3>A Home Rooted in God</h3>
+        <p>Whatever we build — marriage, family, all of it — I want it standing on a foundation that's bigger than the two of us. "He who finds a wife finds a good thing." I plan on being a very grateful exhibit A.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">👶</span>
+        <h3>Mini Versions of Us</h3>
+        <p>Eventually — happily, intentionally — little humans with your laugh and my stubbornness (we'll work on that ratio). A whole house full of chaos and Sunday mornings.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">🚗</span>
+        <h3>Push Gifts, Already Being Planned</h3>
+        <p>Yes, I know what a push gift is. Yes, I already have car opinions. You're welcome in advance.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">🐄</span>
+        <h3>One Extremely Fluffy Cow</h3>
+        <p>Non-negotiable. Possibly a goat as backup. I will not be taking questions about this at this time.</p>
+      </article>
+      <article class="future-card">
+        <span class="future-card__icon">🐕🐕🐈</span>
+        <h3>Two Dogs, One Cat</h3>
+        <p>A full, chaotic, deeply loved little zoo. Walks together, vet bills together, all of it together.</p>
+      </article>
+    </div>
+
+    <!-- Cat-with-heart wax seal motif, recurring -->
+    <div class="seal-divider" aria-hidden="true">
+      <svg viewBox="0 0 64 64" class="seal-icon seal-icon--lg">
+        <circle cx="32" cy="32" r="31" class="seal-icon__bg"/>
+        <path class="seal-icon__cat" d="M19 30c0-7 5-12 13-12s13 5 13 12c0 8-6 15-13 15s-13-7-13-15z"/>
+        <path class="seal-icon__ear" d="M21 21l3 7-7-2z"/>
+        <path class="seal-icon__ear" d="M43 21l-3 7 7-2z"/>
+        <path class="seal-icon__heart" d="M32 34c-4-4-9-2-9 2 0 3 4 6 9 9 5-3 9-6 9-9 0-4-5-6-9-2z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ MEMORY LANE (photo placeholders) ============ -->
+  <section class="section section--blush" id="memories">
+    <p class="section__eyebrow">chapter four</p>
+    <h2 class="section__title">Memory Lane</h2>
+    <p class="section__intro">
+      This part's for you to finish. Swap any of these frames for our actual photos —
+      instructions are in the README. For now, picture your favorites here. 📸
+    </p>
+
+    <div class="memory-grid">
+      <div class="memory-frame memory-frame--photo">
+    <img src="images/aikiss.jpg" alt="one of our first few kisses" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/photo2.jpg" alt="where 'Mwahhhh' came from" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/photo1.jpg" alt="us being silly" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/aifamily.jpg" alt="how our family would look like in another world" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/aisilly.jpg" alt="still us, being silly" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/teddy.jpg" alt="our little baby" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/joyphoto.jpg" alt="Joy" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/babyjoy.jpg" alt="Baby Joy" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/babyjj.jpg" alt="Baby JJ" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/jjphoto.jpg" alt="JJ" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/videocall.jpg" alt="our video call" />
+    </div>
+    <div class="memory-frame memory-frame--photo">
+    <img src="images/together.jpg" alt="our time together" />
+    </div>
+    </div>
+  </section>
+
+  <!-- ============ INTERACTIVE QUESTION ============ -->
+  <section class="section section--ask" id="ask">
+    <p class="section__eyebrow">chapter five</p>
+    <h2 class="section__title">Okay, One Quick Question</h2>
+    <p class="section__intro" id="askPrompt">
+      Just to confirm something — will you keep choosing me, forever, the way I keep choosing you?
+    </p>
+
+    <div class="ask-stage" id="askStage">
+      <button class="ask-btn ask-btn--yes" id="yesBtn">Yes, obviously 💕</button>
+      <button class="ask-btn ask-btn--no" id="noBtn">No</button>
+    </div>
+    <p class="ask-stage__hint" id="askHint">("no" is camera-shy, fair warning)</p>
+
+    <div class="ask-result" id="askResult" hidden>
+      <span class="ask-result__icon">🎉</span>
+      <h3>I knew it. 🥹</h3>
+      <p>Forever it is, then. Sugarplum, Babyboo, Cupcake, Honeybun, Wifeypie — every nickname,
+        every version of you, every year. I'm not going anywhere.</p>
+      <button class="balloon-btn" id="balloonBtn">release some balloons 🎈</button>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING POEM ============ -->
+  <section class="section section--poem" id="poem">
+    <p class="section__eyebrow">the closing</p>
+    <h2 class="section__title">For Joy, My Forever</h2>
+
+    <pre class="poem">Before forever, there was a glance —
+a quiet DM, a small, lucky chance.
+Two years have bloomed from that one little seed
+into a love that answers what I need.
+
+You're my sugarplum at the break of light,
+my babyboo who calls me before night,
+my cupcake sweet on ordinary days,
+my honeybun through love's stranger ways.
+
+Through every mile and every test we've passed,
+through almost-goodbyes that didn't last,
+two weeks of quiet taught both our hearts
+we were never, ever built to stay apart.
+
+So here's to roads we'll wander, hand in hand,
+to twenties spent exploring foreign land,
+to wedding bells and someday tiny shoes,
+to fluffy cows and barking, loyal crews.
+
+To God above who wrote our story's start,
+I give you everything — my hand, my heart.
+Joy by name, and joy you bring to me,
+my cutiepie, my whole eternity.</pre>
+
+    <p class="poem-signoff">— yours, always. Today, in twenty years, and every ordinary
+      Tuesday in between.</p>
+  </section>
+
+  <footer class="footer">
+    <div class="seal-icon-wrap">
+      <svg viewBox="0 0 64 64" class="seal-icon">
+        <circle cx="32" cy="32" r="31" class="seal-icon__bg"/>
+        <path class="seal-icon__cat" d="M19 30c0-7 5-12 13-12s13 5 13 12c0 8-6 15-13 15s-13-7-13-15z"/>
+        <path class="seal-icon__ear" d="M21 21l3 7-7-2z"/>
+        <path class="seal-icon__ear" d="M43 21l-3 7 7-2z"/>
+        <path class="seal-icon__heart" d="M32 34c-4-4-9-2-9 2 0 3 4 6 9 9 5-3 9-6 9-9 0-4-5-6-9-2z"/>
+      </svg>
+    </div>
+    <p>Made with an unreasonable amount of love, for Joy Benedict.</p>
+  </footer>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
